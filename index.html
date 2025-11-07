@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sukumar Mannem – Mechatronics & Robotics</title>
+  <meta name="description" content="Portfolio of Sukumar Mannem – Mechatronics & Robotics (ROS/ROS2, Navigation, Perception, Embedded)">
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --card:#111827;/* gray-900 */
+      --muted:#94a3b8;/* slate-400 */
+      --text:#e2e8f0;/* slate-200 */
+      --accent:#22d3ee;/* cyan-400 */
+      --accent2:#60a5fa;/* blue-400 */
+    }
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial; background:var(--bg); color:var(--text)}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    header{position:sticky;top:0;z-index:40;background:rgba(15,23,42,.8);backdrop-filter:saturate(140%) blur(8px); border-bottom:1px solid #1f2937}
+    nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    nav a.logo{font-weight:800;letter-spacing:.4px}
+    nav .links a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav .links a:hover{color:var(--text)}
+    .hero{padding:96px 0 48px}
+    .hero h1{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0 0 8px}
+    .hero p.lead{color:var(--muted);max-width:820px;margin:8px 0 18px}
+    .pill{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#0b1324;padding:10px 14px;border-radius:999px;font-weight:800;text-decoration:none}
+    .row{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .card{background:linear-gradient(180deg,#0b1324,#0a1222 60%);border:1px solid #1e293b;border-radius:16px}
+    .card p{color:var(--muted)}
+    .section{padding:56px 0}
+    .section h2{font-size:26px;margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .badges{display:flex;flex-wrap:wrap;gap:8px}
+    .badge{background:#0b1324;border:1px solid #1e293b;color:#cbd5e1;padding:6px 10px;border-radius:999px;font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+    .proj{position:relative;overflow:hidden}
+    .proj:hover{transform:translateY(-2px);transition:150ms}
+    .proj .cap{padding:16px}
+    .proj h3{margin:6px 0 6px;font-size:18px}
+    .proj .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .tag{font-size:12px;border:1px solid #1e293b;border-radius:10px;padding:3px 8px;color:#cbd5e1}
+    .proj a.btn{display:inline-block;margin-top:10px;font-size:14px;padding:8px 10px;border:1px solid #334155;border-radius:10px;color:#93c5fd;text-decoration:none}
+    footer{padding:56px 0;color:#94a3b8;text-align:center;border-top:1px solid #1f2937}
+    .split{grid-column:span 7}
+    .side{grid-column:span 5}
+    @media (max-width:900px){.split,.side{grid-column:span 12}}
+    .icon{width:18px;height:18px;vertical-align:-3px;opacity:.9}
+    .cta{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;text-decoration:none;border:1px solid #334155;color:#e2e8f0}
+    .btn:hover{background:#0b1324}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">Sukumar Mannem</a>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home" class="hero">
+  <div class="container row">
+    <div class="split">
+      <h1>Mechatronics & Robotics Engineer (ROS/ROS 2, Navigation, Perception)</h1>
+      <p class="lead">Early-career engineer with hands-on AMR work (Nav2/SLAM, point-cloud perception, EKF sensor fusion), deployment (Docker/K8s, CI/CD), and industrial interfaces (DDS↔MQTT, CAN). Based in Stuttgart, Germany.</p>
+      <div class="cta">
+        <a class="pill" href="#projects">See Projects ↓</a>
+        <a class="btn" href="https://github.com/yourhandle" target="_blank">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/yourhandle/" target="_blank">LinkedIn</a>
+        <a class="btn" href="mailto:sukumarmannem@outlook.com">✉️ Contact</a>
+        <a class="btn" href="Sukumar_Mannem_resume..pdf" download>⬇️ Download CV</a>
+      </div>
+    </div>
+    <div class="side card" style="padding:20px">
+      <h3 style="margin-top:0">Quick Facts</h3>
+      <ul class="muted">
+        <li>🇩🇪 Studied & worked in Germany</li>
+        <li>ROS/ROS 2 • C++ • Python • Docker</li>
+        <li>SLAM/Nav2 • PCL/OpenCV • EKF</li>
+        <li>DDS↔MQTT • CAN/EtherCAT</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<section id="about" class="section">
+  <div class="container row">
+    <div class="split">
+      <h2>About</h2>
+      <p class="muted">M.Sc. Mechatronics & Robotics. Built AMR navigation and perception stacks in ROS 2; delivered containerized deployments and testing pipelines. Seeking roles in robotics software, perception, or autonomy in Germany.</p>
+    </div>
+    <div class="side card" style="padding:18px">
+      <h3 style="margin-top:0">Education</h3>
+      <p><strong>Hochschule Schmalkalden</strong> — M.Sc. (2021–2025)</p>
+      <p><strong>RVR & JC College</strong> — B.E. Mechanical (2016–2020)</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="badges">
+      <span class="badge">ROS / ROS 2</span>
+      <span class="badge">C++17 / Python</span>
+      <span class="badge">SLAM / Nav2</span>
+      <span class="badge">PCL / OpenCV / YOLO</span>
+      <span class="badge">Docker / Kubernetes</span>
+      <span class="badge">GitHub Actions</span>
+      <span class="badge">DDS / MQTT</span>
+      <span class="badge">CAN / EtherCAT</span>
+      <span class="badge">Raspberry Pi / Jetson / Siemens IPC</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Projects</h2>
+    <p class="muted">Confidential work: photos & redacted case studies only. Public work: simulation-first repos linked below.</p>
+    <div class="grid">
+      <article class="card proj">
+        <div class="cap">
+          <h3>AMR Navigation & Perception (Thesis — Case Study)</h3>
+          <p class="muted">Multi-sensor SLAM (LiDAR+IMU+ultrasonic), Nav2 planning, Dockerized deployments. <em>Repo private — photos & metrics only.</em></p>
+          <div class="tags"><span class="tag">ROS 2</span><span class="tag">SLAM</span><span class="tag">Nav2</span><span class="tag">Point Clouds</span></div>
+          <a class="btn" href="#contact">Request details</a>
+        </div>
+      </article>
+
+      <article class="card proj">
+        <div class="cap">
+          <h3>EKF Localization Demo (Encoders + IMU + RTK-GPS)</h3>
+          <p class="muted">Simulation-first fusion demo with rosbag regression tests and plots.</p>
+          <div class="tags"><span class="tag">ROS 2</span><span class="tag">EKF</span><span class="tag">Fusion</span></div>
+          <a class="btn" target="_blank" href="https://github.com/yourhandle/ekf-localization-demo">View Repository</a>
+        </div>
+      </article>
+
+      <article class="card proj">
+        <div class="cap">
+          <h3>Row-Crop Robot Simulation (GPS-less)</h3>
+          <p class="muted">LiDAR ground removal → line fitting → row centerline goals; EKF for stable odom.</p>
+          <div class="tags"><span class="tag">LiDAR</span><span class="tag">RANSAC</span><span class="tag">Navigation</span></div>
+          <a class="btn" target="_blank" href="https://github.com/yourhandle/row-crop-robot-sim">View Repository</a>
+        </div>
+      </article>
+
+      <article class="card proj">
+        <div class="cap">
+          <h3>MoveIt 2 Pick-&-Place (UR5e — Sim)</h3>
+          <p class="muted">Detection stub → grasp pose → MoveIt 2 plan with jerk/acc limits.</p>
+          <div class="tags"><span class="tag">MoveIt 2</span><span class="tag">UR5e</span><span class="tag">CV</span></div>
+          <a class="btn" target="_blank" href="https://github.com/yourhandle/moveit2-pick-place-sim">View Repository</a>
+        </div>
+      </article>
+
+      <article class="card proj">
+        <div class="cap">
+          <h3>OPC UA ↔ MQTT Bridge</h3>
+          <p class="muted">PLC tag streaming, retries/backoff, and Grafana-ready topics.</p>
+          <div class="tags"><span class="tag">OPC UA</span><span class="tag">MQTT</span><span class="tag">Industry 4.0</span></div>
+          <a class="btn" target="_blank" href="https://github.com/yourhandle/opcua-mqtt-bridge">View Repository</a>
+        </div>
+      </article>
+
+      <article class="card proj">
+        <div class="cap">
+          <h3>STM32 BLDC FOC Demo</h3>
+          <p class="muted">Current & velocity loops with UART telemetry and Python tuner.</p>
+          <div class="tags"><span class="tag">STM32</span><span class="tag">FOC</span><span class="tag">Control</span></div>
+          <a class="btn" target="_blank" href="https://github.com/yourhandle/stm32-foc-demo">View Repository</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p class="muted">Email: <a href="mailto:sukumarmannem@outlook.com" style="color:#93c5fd">sukumarmannem@outlook.com</a></p>
+    <p class="muted">LinkedIn: <a target="_blank" href="https://www.linkedin.com/in/yourhandle/" style="color:#93c5fd">/in/yourhandle</a></p>
+    <p class="muted">GitHub: <a target="_blank" href="https://github.com/yourhandle" style="color:#93c5fd">@yourhandle</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© <span id="y"></span> Sukumar Mannem. All rights reserved.</div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
